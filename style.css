@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playwrite+NO:wght@100..400&family=Raleway:ital,wght@0,100..900;1,100..900&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&family=Sekuya&display=swap');
+
+body{
+  font-size:22px;
+  font-family:'Inter';
+  background-image: url('mnmom.jpg');
+  background-repeat:no-repeat;
+  background-size:cover;
+  backdrop-filter:blur(6px);
+}
+#firstMessage{
+  animation-name:fadeIn;
+  animation-duration:3s;
+  animation-timing-function:ease-in-out;
+  transition:scale 3s ease-in-out;
+}
+@keyframes fadeIn{
+  0%{
+    opacity:0;
+    transform:scale(0%);
+  }
+  to{
+    transform:scale(100%);
+  }
+}
+#myButton{
+  width:90px;
+  font-size:22px;
+  animation-name:open;
+  animation-duration:3s;
+  animation-timing-function:ease-in-out;
+  transition:width 3s linear;
+  border:2px solid black;
+  border-top-right-radius: 9px;
+  padding:4px;
+  transition:scale ease-in-out;
+  box-shadow:5px -2px 43px black;
+}
+#myButton:hover{
+  background-color:yellow;
+  color:green;
+}
+@keyframes open{
+  0%{
+    transform: scale(0%);
+    width:0px;
+  }
+  50%{
+    width:120px;
+  }
+  70%{
+    width:76px;
+  }
+  97%{
+    width:87px;
+  }
+  to{
+    width:90px;
+    transform:scale(100%);
+  }
+}
+.container{
+  border:2px solid white;
+  cursor:pointer;
+  display: flex;
+  overflow-x:scroll;
+  background-color:rgb(255, 255, 255, 0.2);
+  box-shadow:2px 2px 22px black;
+  border-radius:5px;
+  height:220px;
+  width:220px;
+  scroll-behavior:smooth;
+  padding:3px;
+  
+}
+
+#myImage{
+  box-shadow:-2px 2px 9px black;
+  border-left:2px solid black;
+  animation-name: autoSlide;
+  animation-duration:3s;
+  animation-timing-function:linear;
+ animation-direction:right;
+  height:220px;
+  width:220px;
+  margin:auto;
+  transition: margin 3s ease-out;
+}
+@keyframes autoSlide{
+  from{
+    margin-left:-120px;
+  }
+  to{
+   margin-left:0px;
+  }
+}
+#containerMain{
+  transition:opacity 3s ease-in-out;
+  overflow:auto;
+  opacity:0;
+  background-color:rgb(255, 255, 255, 0.2);
+  box-shadow:2px 2px 32px black;
+  border-radius:12px;
+  padding:5px;
+  justify-self:center;
+  width:320px;
+  height:420px;
+  color:white;
+  text-shadow:2px 2px 9px black;
+}
+#tula{
+  font-size:16px;
+}
+#greeting{
+  opacity:0;
+  color: white;
+  text-shadow:2px 2px 12px black;
+}
+
+#myParag{
+  opacity:0;
+  background-color:rgb(255, 255, 255, 0.2);
+  color:white;
+  padding:9px;
+  box-shadow:2px 2px 22px black;
+}
